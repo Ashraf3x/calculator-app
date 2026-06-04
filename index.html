@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="myPage">
+        <div class="myCalc">
+            <h1 class="myTitle">Calculator</h1>
+            <input type="text" id="myScreen" disabled />
+
+            <div class="myScientific">
+                <button class="mySci" onclick="pressFunction('sin')">sin</button>
+                <button class="mySci" onclick="pressFunction('cos')">cos</button>
+                <button class="mySci" onclick="pressFunction('tan')">tan</button>
+                <button class="mySci" onclick="pressFunction('log')">log</button>
+                <button class="mySci" onclick="pressFunction('ln')">ln</button>
+
+                <button class="mySci" onclick="pressFunction('sq')">x²</button>
+                <button class="mySci" onclick="pressFunction('sqrt')">√x</button>
+                <button class="mySci" onclick="pressOperator('**')">xⁿ</button>
+                <button class="mySci" onclick="pressConstant(3.141592653589793)">π</button>
+                <button class="mySci" onclick="pressConstant(2.718281828459045)">e</button>
+            </div>
+
+            <div class="myBtns">
+                <button class="myClear" onclick="clearCalc()">C</button>
+                <button class="myBackspace" onclick="backspace()">DEL</button>
+                <button class="myFunc" onclick="pressOperator('%')">%</button>
+                <button class="myFunc" onclick="pressOperator('/')">/</button>
+
+                <button class="myNum" onclick="pressNumber(7)">7</button>
+                <button class="myNum" onclick="pressNumber(8)">8</button>
+                <button class="myNum" onclick="pressNumber(9)">9</button>
+                <button class="myOp" onclick="pressOperator('*')">*</button>
+
+                <button class="myNum" onclick="pressNumber(4)">4</button>
+                <button class="myNum" onclick="pressNumber(5)">5</button>
+                <button class="myNum" onclick="pressNumber(6)">6</button>
+                <button class="myOp" onclick="pressOperator('-')">-</button>
+
+                <button class="myNum" onclick="pressNumber(1)">1</button>
+                <button class="myNum" onclick="pressNumber(2)">2</button>
+                <button class="myNum" onclick="pressNumber(3)">3</button>
+                <button class="myOp" onclick="pressOperator('+')">+</button>
+
+                <button class="myNum myZero" onclick="pressNumber(0)">0</button>
+                <button class="myNum" onclick="pressOperator('.')">.</button>
+                <button class="myEqual" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="calc.js"></script>
+</body>
+</html>
